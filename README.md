@@ -86,6 +86,7 @@ Git uses several threads for packing; cairn uses one.
 
 ## Limitations
 
+- Default `blame` abbreviates hashes to one character more than other commands, as git up to 2.50 does. Newer git dropped the extra character.
 - Packs are read into memory whole and built in memory; repositories with multi-gigabyte packs need that much RAM. Everything is single-threaded.
 - Transport is local paths and loopback HTTP only. There is no SSH, TLS or authentication, and only protocol v2 is spoken for fetches (pushes use the classic protocol, as git does).
 - Merge commits are shown without combined (`--cc`) hunks; `diff` during a conflict shows the difference from our side.
