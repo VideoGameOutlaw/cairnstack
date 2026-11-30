@@ -48,7 +48,7 @@ fn log_show_and_diff_match_git() {
         }
         for f in ["f1.txt", "src/f2.txt", "doc/f3.txt", "src/deep/f1.txt"] {
             if d.join(f).exists() {
-                same(&d, &["blame", f]);
+                same(&d, &["blame", "-l", f]);
                 same(&d, &["blame", "-p", f]);
                 same(&d, &["log", "--follow", "--oneline", f]);
             }
