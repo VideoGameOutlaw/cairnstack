@@ -1,0 +1,29 @@
+[package]
+name = "cairnstack"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "A git-compatible version control system written from scratch in Rust with no dependencies"
+repository = "https://github.com/VideoGameOutlaw/cairnstack"
+
+[lib]
+name = "cairn"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cairn"
+path = "src/main.rs"
+
+[profile.release]
+debug = false
+opt-level = 3
+
+[profile.dev]
+opt-level = 1
+debug = 1
+
+[lints.clippy]
+type_complexity = "allow"
+too_many_arguments = "allow"
+needless_range_loop = "allow"
+precedence = "allow"

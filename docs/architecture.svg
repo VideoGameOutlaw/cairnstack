@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Cairnstack architecture"><defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1d2730" stroke-width="1"/></pattern><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8fa3b3"/></marker></defs><rect width="1120" height="620" rx="14" fill="#11171d"/><rect width="1120" height="620" rx="14" fill="url(#g)"/><g font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="40" y="58" font-size="30" font-weight="700" fill="#f2efe6">Cairnstack</text><text x="40" y="84" font-size="14.5" fill="#9fb0bd">A git-compatible version control system in Rust: standard library only, no unsafe code, no crates.</text>
+<rect x="250" y="112" width="330" height="66" rx="30" fill="#e9d8a6"/>
+<text x="415.0" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#14181d">Commands</text>
+<text x="415.0" y="156" text-anchor="middle" font-size="12.5" fill="#14181d">commit  merge  rebase  log  bisect  worktree</text>
+<rect x="205" y="186" width="420" height="66" rx="30" fill="#d9b98a"/>
+<text x="415.0" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#14181d">History and diff</text>
+<text x="415.0" y="230" text-anchor="middle" font-size="12.5" fill="#14181d">Myers, patience, histogram; renames; blame; graph</text>
+<rect x="165" y="260" width="500" height="66" rx="30" fill="#c99a78"/>
+<text x="415.0" y="284" text-anchor="middle" font-size="15" font-weight="700" fill="#14181d">Merge</text>
+<text x="415.0" y="304" text-anchor="middle" font-size="12.5" fill="#14181d">ort-style trees, virtual bases, diff3 and zdiff3 conflicts</text>
+<rect x="130" y="334" width="570" height="66" rx="30" fill="#a9a39a"/>
+<text x="415.0" y="358" text-anchor="middle" font-size="15" font-weight="700" fill="#14181d">Index, refs and work tree</text>
+<text x="415.0" y="378" text-anchor="middle" font-size="12.5" fill="#14181d">index v2 to v4; loose, packed and reftable refs; attributes; sparse</text>
+<rect x="95" y="408" width="640" height="66" rx="30" fill="#8b98a0"/>
+<text x="415.0" y="432" text-anchor="middle" font-size="15" font-weight="700" fill="#14181d">Object database</text>
+<text x="415.0" y="452" text-anchor="middle" font-size="12.5" fill="#14181d">loose, packs, deltas, multi-pack index, commit-graph, Bloom, bitmaps</text>
+<rect x="60" y="482" width="710" height="66" rx="30" fill="#6f8593"/>
+<text x="415.0" y="506" text-anchor="middle" font-size="15" font-weight="700" fill="#0d1318">Primitives</text>
+<text x="415.0" y="526" text-anchor="middle" font-size="12.5" fill="#0d1318">SHA-1 with collision detection, SHA-256, deflate, inflate, CRC-32, EWAH</text>
+<line x1="40" y1="556" x2="790" y2="556" stroke="#3a4a56" stroke-width="2"/><text x="415" y="584" text-anchor="middle" font-size="12.5" fill="#9fb0bd">fsx: every mutation is a traced operation (create, write, sync, rename), which the crash tests replay</text>
+<rect x="850" y="112" width="232" height="130" rx="10" fill="#17212a" stroke="#6fd3d8" stroke-width="1.5"/><text x="868" y="138" font-size="14.5" font-weight="700" fill="#6fd3d8">Transport</text>
+<text x="868" y="160" font-size="12.5" fill="#c4d0d9">pkt-line, protocol v2</text>
+<text x="868" y="178" font-size="12.5" fill="#c4d0d9">pipes and loopback HTTP</text>
+<text x="868" y="196" font-size="12.5" fill="#c4d0d9">shallow, partial, thin packs</text>
+<rect x="850" y="264" width="232" height="130" rx="10" fill="#17212a" stroke="#e6c15a" stroke-width="1.5"/><text x="868" y="290" font-size="14.5" font-weight="700" fill="#e6c15a">System git</text>
+<text x="868" y="312" font-size="12.5" fill="#c4d0d9">differential fuzzing</text>
+<text x="868" y="330" font-size="12.5" fill="#c4d0d9">fsck, verify-pack, bundles</text>
+<text x="868" y="348" font-size="12.5" fill="#c4d0d9">clones in both directions</text>
+<rect x="850" y="416" width="232" height="130" rx="10" fill="#17212a" stroke="#ff8a80" stroke-width="1.5"/><text x="868" y="442" font-size="14.5" font-weight="700" fill="#ff8a80">Hostile input</text>
+<text x="868" y="464" font-size="12.5" fill="#c4d0d9">mangled packs and indexes</text>
+<text x="868" y="482" font-size="12.5" fill="#c4d0d9">kill at every operation</text>
+<text x="868" y="500" font-size="12.5" fill="#c4d0d9">torn and un-synced writes</text>
+<path d="M848 177 C790 177 740 177 632 200" fill="none" stroke="#6fd3d8" stroke-width="1.6" marker-end="url(#m)"/><path d="M848 329 C800 329 760 330 708 356" fill="none" stroke="#e6c15a" stroke-width="1.6" marker-end="url(#m)"/><path d="M848 481 C820 481 800 490 776 505" fill="none" stroke="#ff8a80" stroke-width="1.6" marker-end="url(#m)"/>
+</g></svg>
